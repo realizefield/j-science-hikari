@@ -1,0 +1,88 @@
+/* ============================================
+   GAMBA中学理科 光  ― 動かせる図（hikari.js）用スタイル
+   app.css は変更せず、この1枚だけ追加で読み込みます
+   ============================================ */
+.hk-wrap{
+  background:#fff;
+  border:2px solid #FFB74D;
+  border-radius:12px;
+  padding:10px 12px 12px;
+  margin:14px 0;
+}
+.hk-title{
+  display:inline-block;
+  background:#FFF3E0;
+  color:#E67838;
+  font-weight:bold;
+  font-size:14px;
+  border:2px solid #FFB74D;
+  border-radius:16px;
+  padding:2px 14px;
+  margin-bottom:6px;
+}
+.hk-svg{
+  display:block;
+  width:100%;
+  height:auto;
+  touch-action:none;
+  user-select:none;
+  -webkit-user-select:none;
+  background:linear-gradient(#FFFEFA,#FFFFFF);
+  border-radius:8px;
+}
+.hk-t{
+  paint-order:stroke;
+  stroke:#fff;
+  stroke-width:3px;
+  stroke-linejoin:round;
+  font-family:"Hiragino Maru Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  pointer-events:none;
+}
+.hk-ctrl{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 14px;
+  align-items:center;
+  margin-top:8px;
+  font-size:14px;
+}
+.hk-sl{display:inline-flex;align-items:center;gap:6px;font-weight:bold;color:#455A64;}
+.hk-sl input[type=range]{width:150px;accent-color:#FF8C42;}
+.hk-val{display:inline-block;min-width:3.6em;color:#C0392B;font-family:"Courier New",monospace;}
+.hk-ck{display:inline-flex;align-items:center;gap:4px;font-weight:bold;color:#455A64;cursor:pointer;}
+.hk-btn{
+  background:#fff;
+  border:2px solid #FF8C42;
+  color:#E67838;
+  padding:4px 12px;
+  border-radius:16px;
+  font-weight:bold;
+  font-size:13px;
+  cursor:pointer;
+  transition:.15s;
+}
+.hk-btn:hover{background:#FFF3E0;}
+.hk-btn.on{background:#FF8C42;color:#fff;}
+.hk-btn.dis{opacity:.35;pointer-events:none;}
+.hk-grp{display:inline-flex;gap:4px;flex-wrap:wrap;align-items:center;}
+.hk-grp .lab{font-weight:bold;color:#455A64;margin-right:2px;}
+.hk-read{
+  background:#FFF9C4;
+  border-radius:8px;
+  padding:8px 12px;
+  margin-top:8px;
+  font-weight:bold;
+  font-size:15px;
+  line-height:1.7;
+}
+.hk-read .ok{color:#2E7D32;}
+.hk-read .ng{color:#C62828;}
+.hk-read .num{color:#C0392B;font-family:"Courier New",monospace;}
+.hk-hint{font-size:12px;color:#777;font-weight:normal;margin-left:4px;}
+@media (max-width:600px){
+  .hk-sl input[type=range]{width:120px;}
+  .hk-read{font-size:14px;}
+}
+@media (max-width:600px){
+  .hk-hint{display:block;margin:4px 0 0;}
+}
